@@ -69,8 +69,6 @@ The project was developed to gain hands-on experience with full-stack Java devel
 
 ## 📂 Project Structure
 ```
-<img width="1440" height="740" alt="image" src="https://github.com/user-attachments/assets/d320f2c2-24e4-4260-81ef-2b7b254a5bb8" />
-```
 ```
 src
 ├── main
@@ -208,10 +206,10 @@ Through this project, I gained practical experience with:
 
 ## 👨‍💻 Author
 
-**Karthikeyan**
+**Nithish R**
 
 GitHub:
-https://github.com/Karthikjv27
+https://github.com/nithishramasamy2006-create
 
 ---
 
